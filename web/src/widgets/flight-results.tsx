@@ -1,6 +1,6 @@
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Plane, Clock, ArrowRight, Snowflake } from "lucide-react";
+import { Plane, Snowflake } from "lucide-react";
 
 interface Flight {
   id: string;
